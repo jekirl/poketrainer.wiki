@@ -1,0 +1,97 @@
+# Configuration Guide for good results
+
+First off,  ` "STEP_SIZE"` , should be changed immediately especially if you want to run this bot on your main account or hatch eggs.
+
+` "STEP_SIZE"` is in Meters Per Second (M/s), and the default is set to 100, That is 223 Mile Per Hour (MPH). Reducing this value to '10' or lower will greatly reduce your chance of being banned or soft banned by the games code. Sure it runs slower but play smart and safe is the best way to avoid detection.
+
+## Configuration settings Explained
+
+`"accounts": [` - Everything after this block is either general config settings or account settings, Each specific block of Account based settings will start with a `{` Followed by "auth_service" and end with a `}`. The settings between these brackets define everything for that account, and unless defined again will be used as default settings for every subsequent account. Accounts made in this order are defined by default as 0, 1, 2, Etc.... (this is a behind the scenes definition so placing your accounts in order in the configuration file is the only way to visually identify the account order at this time)
+
+Example: 
+```
+
+{
+  "accounts": [
+    {
+      "auth_service": "google",
+      "username": "SomeUserName",
+      "password": "SomePassword",
+      "location": "Some Location (Specific or Lat,Long)",
+      "USE_GOOGLE": true,
+      "GMAPS_API_KEY": "Need_A_Google_maps_API",
+      "KEEP_CP_OVER": 500,
+      "KEEP_IV_OVER": 50,
+      "STEP_SIZE": 7,
+      "EXPERIMENTAL": true,
+      "SKIP_VISITED_FORT_DURATION": 600,
+      "SPIN_ALL_FORTS": true,
+      "STAY_WITHIN_PROXIMITY": 9999,
+      "AUTO_USE_LUCKY_EGG": false,
+      "MIN_ITEMS": {
+	"ITEM_POKE_BALL": 20,
+	"ITEM_GREAT_BALL": 50,
+        "ITEM_POTION": 0,
+        "ITEM_SUPER_POTION": 0,
+        "ITEM_HYPER_POTION": 30,
+        "ITEM_MAX_POTION": 30,
+        "ITEM_BLUK_BERRY": 20,
+        "ITEM_NANAB_BERRY": 20,
+        "ITEM_REVIVE": 10,
+        "ITEM_MAX_REVIVE": 10,
+        "ITEM_RAZZ_BERRY": 20
+      },
+      "POKEMON_EVOLUTION": {
+        "PIDGEY": 12,
+        "WEEDLE":12
+      },
+      "MIN_SIMILAR_POKEMON": 3,
+      "CATCH_POKEMON": true,
+      "KEEP_POKEMON_NAMES": ["MEWTWO"],
+      "THROW_POKEMON_NAMES": ["PIDGEY"],
+      "LIST_POKEMON_BEFORE_CLEANUP": false,
+      "LIST_INVENTORY_BEFORE_CLEANUP": true,
+      "MAX_CATCH_ATTEMPTS": 10,
+      "RELEASE_DUPLICATES": false,
+      "RELEASE_DUPLICATES_MAX_LV": 1000,
+      "RELEASE_DUPLICATES_SCALER": 0.9,
+      "DEFINE_POKEMON_LV": "CP"
+    }
+    {
+      "auth_service": "ptc",
+      "username": "someusername",
+      "password": "password",
+      "location": "University of Southern California, Los Angeles, CA",
+      "USE_GOOGLE": false,
+      "MIN_KEEP_IV": 70
+    }
+  ]
+}
+```
+As seen above there are 2 accounts specified, One uses Google Auth, One uses PTC. The first account is designated "0" for the switch `python pokecli.py -i 0` While the second account using PTC would be `python pokecli.py -i 1`. In the case for PTC it will grab the values from the google defined account unless a different set of values is placed under it.
+
+## Configuration (non-exhaustive)
+`USE_GOOGLE` will enable google walking directions for navigation You will probably need to provide an api key in `GMAPS_API_KEY` to avoid rate limits
+
+`STEP_SIZE` corresponds to how many meters you want to move at most between server calls, set this around `4-6` for walking or `100-200` for really, really fast driving
+
+`MIN_KEEP_IV` is the minimum pokemon IV that you want to keep, note that the highest CP pokemon you have will always be kept regardless of its IV Setting this to 0 will never transfer anything
+
+`KEEP_CP_OVER` Never transfer any pokemon above this CP Setting this to 0 will never transfer anything
+`EXPERIMENTAL` will set the flag to use exeperimental features
+
+`SKIP_VISITED_FORT_DURATION` [Experimental] Avoid a fort for a given number of seconds Setting this to 500 means avoid a fort for 500 seconds before returning, (Should be higher than 300 to have any effect). This will let the bot explore a bigger area.
+
+`SPIN_ALL_FORTS` [Experimental] will try to route using google maps(must have key) to all visible forts, if `SKIP_VISITED_FORT_DURATION` is set high enough, you may roam around forever.
+
+`KEEP_POKEMON_IDS` IDs of pokemon you want the bot to hold regardless of IV/CP
+
+`CATCH_POKEMON` Allows you to disabling catching pokemon if you just want to mine for the forts for pokeballs
+
+`EGG_INCUBATION`
+
+`ENABLE` enables automatic use of incubators (default: true)
+
+`USE_DISPOSABLE_INCUBATOR` enables use of disposable (3-times use) incubators (default: false)
+
+`BIG_EGGS_FIRST` incubate big eggs (most km) first (default: true)

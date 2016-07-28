@@ -10,27 +10,32 @@ First off,  ` "STEP_SIZE"` , should be changed immediately especially if you wan
 
 Example: 
 ```
-
 {
   "accounts": [
     {
       "auth_service": "google",
-      "username": "SomeUserName",
-      "password": "SomePassword",
-      "location": "Some Location (Specific or Lat,Long)",
+      "username": "Your_User_Name",
+      "password": "Your_PASSWORD",
+      "location": "Physical Address or Latitude,Longitude",
       "USE_GOOGLE": true,
-      "GMAPS_API_KEY": "Need_A_Google_maps_API",
+      "GMAPS_API_KEY": "Google_Maps_API",
       "KEEP_CP_OVER": 500,
-      "KEEP_IV_OVER": 50,
+      "KEEP_IV_OVER": 80,
       "STEP_SIZE": 7,
       "EXPERIMENTAL": true,
       "SKIP_VISITED_FORT_DURATION": 600,
       "SPIN_ALL_FORTS": true,
       "STAY_WITHIN_PROXIMITY": 9999,
+      "WANDER_STEPS": 50
       "AUTO_USE_LUCKY_EGG": false,
+      "EGG_INCUBATION": {
+        "ENABLE": true,
+        "USE_DISPOSABLE_INCUBATORS": false,
+        "BIG_EGGS_FIRST": true
+      },
       "MIN_ITEMS": {
-	"ITEM_POKE_BALL": 20,
-	"ITEM_GREAT_BALL": 50,
+	"ITEM_POKE_BALL": 50,
+	"ITEM_GREAT_BALL": 100,
         "ITEM_POTION": 0,
         "ITEM_SUPER_POTION": 0,
         "ITEM_HYPER_POTION": 30,
@@ -41,8 +46,19 @@ Example:
         "ITEM_MAX_REVIVE": 10,
         "ITEM_RAZZ_BERRY": 20
       },
+      "NEEDY_ITEM_FARMING": {
+        "ENABLE": true,
+        "POKEBALL_CONTINUE_THRESHOLD": 50,
+        "POKEBALL_FARM_THRESHOLD": 10,
+        "FARM_IGNORE_POKEBALL_COUNT": false,
+        "FARM_IGNORE_GREATBALL_COUNT": false,
+        "FARM_IGNORE_ULTRABALL_COUNT": false,
+        "FARM_IGNORE_MASTERBALL_COUNT": true,
+        "FARM_OVERRIDE_STEP_SIZE": -1
+      },
       "POKEMON_EVOLUTION": {
         "PIDGEY": 12,
+	"RATTATA": 25,
         "WEEDLE":12
       },
       "MIN_SIMILAR_POKEMON": 3,
@@ -56,7 +72,7 @@ Example:
       "RELEASE_DUPLICATES_MAX_LV": 1000,
       "RELEASE_DUPLICATES_SCALER": 0.9,
       "DEFINE_POKEMON_LV": "CP"
-    }
+    },
     {
       "auth_service": "ptc",
       "username": "someusername",
@@ -67,6 +83,7 @@ Example:
     }
   ]
 }
+
 ```
 As seen above there are 2 accounts specified, One uses Google Auth, One uses PTC. The first account is designated "0" for the switch `python pokecli.py -i 0` While the second account using PTC would be `python pokecli.py -i 1`. In the case for PTC it will grab the values from the google defined account unless a different set of values is placed under it.
 

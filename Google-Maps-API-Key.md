@@ -1,10 +1,7 @@
 ##How to get your own Google Maps key and use it for this project
-This project uses Google Maps. There's one map coupled with the project, but as it gets more popular we'll definitely hit the rate-limit making the map unusable.
-### Often this error is encounterd
+This project uses Google Maps. The API is necessary for the bot to track PokeStop locations and set paths to them.
 
-![Map Error](http://i.imgur.com/EOdAqUo.png)
-
-### How to fix this
+### How to use Google Maps API:
 1. Go to [Google API Console](https://console.developers.google.com/)
 2. If it's the first time, click 'Next' on a bunch of pop-ups or just click somewhere where the pop-ups aren't
 3. Create Credentials
@@ -19,25 +16,23 @@ This project uses Google Maps. There's one map coupled with the project, but as 
 4. Get your API Key
    - Click on Credentials again
    - Click Create --> API
-   - Choose 'Browser Key'
+   - Choose 'Server Key'
    - Click 'Create' and then copy the API Key somewhere
    
-   ![API Browser Key](http://i.imgur.com/csEFWKd.png)
+   ![API Server Key](http://i.imgur.com/csEFWKd.png)
 
-   ![API Browser Key](http://i.imgur.com/6upJVIr.png)
+   ![API Server Key](http://i.imgur.com/0vuswBR.png)
 
-5. Enable two Google Maps APIs
-   - Google Maps Javascript API - Enables Displaying of Map
+5. Enable the following Google Maps API
+   - Google Maps Directions API Service - Enables Google Direction Services
      - Click on 'Library'
-     - Click on Google Maps Javascript API
+     - Click 'More' Under Google Maps APIs
+     - Choose Google Maps Directions API
      - Click 'ENABLE'
-   - Google Places API Web Service - Enables Location Searching
-     - Click on 'Library'
-     - Type 'Places' into the search box ' Search all 100+ APIs'
-     - Choose Google Places API Web Service
-     - Click 'ENABLE'
+
+*Note: Creating a project for each bot gives each bot its own request quota. This allows for multiple bots without quickly using up their quota.
 
 ### Configuration of API Key
 Inside your `config.json` file you need to put this key in between the quotes after `"GMAPS_API_KEY": "KEY_GOES_HERE",`
 
-*This area borrowed from [PokemonGo-Map](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)
+*This area borrowed from [PokemonGo-Map](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) and edited for our use.

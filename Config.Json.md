@@ -121,7 +121,7 @@ EXAMPlES: If you set lvl to "IV" while having two Snorlaxs, one with stats CP:14
 
 ### `NEEDY_ITEM_FARMING` [Experimental] will cease trying to catch pokemon and roam around to collect more pokeballs when inventory is low
 
-`ENABLE` : Boolean, whether or not this feature is enabled
+`ENABLE` : Boolean, whether or not this feature is enabled. If `EXPERIMENTAL` OR `CATCH_POKEMON` are `false`, this configuration will disable itself.
 
 `POKEBALL_FARM_THRESHOLD` : `Integer`, when the observed pokeball count drops on or below this number, skip catching pokemon and begin collecting.
 
@@ -130,4 +130,3 @@ EXAMPlES: If you set lvl to "IV" while having two Snorlaxs, one with stats CP:14
 `FARM_IGNORE_POKEBALL_COUNT`: `Boolean`, Whether to include this ball in counting. Same goes for `GREATBALL`, `ULTRABALL`, and `MASTERBALL`. `Masterball` is ignored by default.
 
 `FARM_OVERRIDE_STEP_SIZE`: `Integer`, When it goes into farming mode, the bot assumes this step size to potentially speed up resource gathering. This might lead to softbans. Setting to -1 disables this feature. Disabled by default for safety.
-If `EXPERIMENTAL` OR `CATCH_POKEMON` are `false`, this configuration will disable itself.

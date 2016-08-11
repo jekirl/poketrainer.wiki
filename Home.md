@@ -17,7 +17,7 @@ Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform.
 * Auto Egg Incubation
 * And more. (See [Configuration Guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide))
 
-# Helpful topics that need to be added**
+# Helpful topics that need to be added
 * Install guides on all three mainstream OS EX:(Windows, OSX, Linux).
 * Configuration Guide / Examples.
 * ETC.

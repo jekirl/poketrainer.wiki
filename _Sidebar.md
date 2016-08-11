@@ -1,4 +1,4 @@
-poketrainer (Master)
+PTrainer (Master)
 ======
 
 - [[Home]]

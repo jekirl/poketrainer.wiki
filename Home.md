@@ -7,7 +7,7 @@
 This Wiki could use some work. Feel free to stop by and add things.
 
 # About
-Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform. Poketrainer originally was a proof of concept and developed into a full blown poketrainer with only some minor bugs. Poketrainer relies on the pgoapi as a base and utilizes its functions to create a fully functional poketrainer.
+Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform through the use of python as the development language of choice. Poketrainer originally was a proof of concept and developed into a full blown poketrainer with only some minor bugs. Poketrainer relies on the pgoapi as a base and utilizes its functions to create a fully functional poketrainer.
 
 # Features
 * Auto fort spinning (Configurable options available)

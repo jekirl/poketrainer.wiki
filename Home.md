@@ -6,11 +6,20 @@
 
 This Wiki could use some work. Feel free to stop by and add things.
 
-**Helpful topics that need to be added**
+# About
+Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform. Poketrainer originally was a proof of concept and developed into a full blown poketrainer with only some minor bugs. Poketrainer relies on the pgoapi as a base and utilizes its functions to create a fully functional poketrainer.
+
+# Features
+* Auto fort spinning (Configurable options available)
+* Auto capture pokemon (Configurable options available)
+* Google Maps API support (Must get API key see [Google Maps API Key](https://github.com/j-e-k/poketrainer/wiki/Google-Maps-API-Key))
+* Auto Evolution (In development)
+* Auto Egg Incubation
+* And more. (See [Configuration Guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide))
+
+# Helpful topics that need to be added**
 * Install guides on all three mainstream OS EX:(Windows, OSX, Linux).
-* Features page.
 * Configuration Guide / Examples.
-* An About page describing what poketrainer hopes to accomplish and what its future goals are.
 * ETC.
 
 

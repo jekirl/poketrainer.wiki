@@ -6,6 +6,7 @@ PTrainer (Master)
 - [[Google Maps API Key]]
 - [[POGOProtos ID List]]
 - [[Setup Guide (WIP)]]
+- [[libencrypt.so]]
 
 PTrainer (Dev)
 ======

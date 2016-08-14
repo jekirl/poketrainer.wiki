@@ -7,7 +7,9 @@ Installing on windows is straight forward.
 
 Requirements
 1. Python 2.7.x +
+
 2. Cygwin
+
 3. Patience 
 
 * Download & Install [Python](https://www.python.org/downloads/) (Pick the right version, currently 2.7.x is fully supported).

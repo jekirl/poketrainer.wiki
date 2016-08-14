@@ -11,7 +11,7 @@ Installing on windows is straight forward.
 * Add pip to the system path. (If you dont know how [Search Google](https://www.google.com/#q=add+pip+to+path))
 * Now open a command prompt window and verify that you can run two commands `Python -v` & `pip -V`.
 * If you can run these commands your going to want to keep command prompt open and navigate to the folder you stored poketrainer in.
-*After that you are going to want to run this command `pip install -r requirements.txt`.
+* After that you are going to want to run this command `pip install -r requirements.txt`.
 
 
 

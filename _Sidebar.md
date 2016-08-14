@@ -7,6 +7,7 @@ PTrainer (Master)
 - [[POGOProtos ID List]]
 - [Setup Guide (WIP)](https://github.com/j-e-k/poketrainer/wiki/Setup-Guide)
 - [[libencrypt.so]]
+- [Ban-Detection](https://github.com/j-e-k/poketrainer/wiki/Ban-Detection)
 
 PTrainer (Dev)
 ======

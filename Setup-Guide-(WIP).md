@@ -5,13 +5,14 @@ In this page we will describe how to generally setup poketrainer.
 # Windows
 Installing on windows is straight forward.
 
-Requirements
-1. Python 2.7.x +
+Requirements:
+* Python 2.7.x +
+* Cygwin
+* Patience 
 
-2. Cygwin
+***
 
-3. Patience 
-
+Installing:
 * Download & Install [Python](https://www.python.org/downloads/) (Pick the right version, currently 2.7.x is fully supported).
 * Download and Install [Cygwin](http://www.cygwin.com/).  When you get to the "Select Packages" screen, expand the "Devel" section, find the make package([Source](http://superuser.com/questions/154418/where-do-i-get-make-for-cygwin)). We need this for making the [libencrypt.so](https://github.com/j-e-k/poketrainer#post-unknown6-changes) file. Warning this does take some time to install.
 * Download the latest version of [poketrainer](https://github.com/j-e-k/poketrainer) & Unzip it into its own folder.

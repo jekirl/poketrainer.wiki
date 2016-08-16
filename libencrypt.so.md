@@ -8,6 +8,7 @@ Long story: Niantic released an update that changed the way the map data is repo
 This is complicated and varies per OS.
 Referencing issue [436](https://github.com/j-e-k/poketrainer/issues/436).
 The only way thus so far to compile it works only in linux and OSX (See [Here](https://github.com/j-e-k/poketrainer/issues/436#issuecomment-238175169) for a potential windows work around using cygwin.)
+See [here](https://github.com/j-e-k/poketrainer/issues/423#issuecomment-238119890) also. 
 
 You run this command in the terminal `wget http://pgoapi.com/pgoencrypt.tar.gz && tar -xf pgoencrypt.tar.gz && cd pgoencrypt/src/ && make`
 Then move the libencrypt.so to the same directory as pokecli.py

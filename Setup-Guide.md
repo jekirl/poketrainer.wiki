@@ -42,7 +42,7 @@ On Debian or Ubuntu Linux:
 * Install pip: `easy_install pip`
 * Install required python modules via pip: `pip install -r requirements.txt`
 * See [here](https://github.com/j-e-k/poketrainer/wiki/libencrypt.so) for how to compile the libencrypt.so. If you don't want to compile it yourself, you could also search for a precompiled version on [Google](https://www.google.ch/search?q=libencrypt.so+linux+pokemongo) (Use at own risk!)
-* Copy libencrypt.so or encrypt.so to your bot directory
+* Copy `libencrypt.so` or `encrypt.so` to your bot directory
 * Edit your `config.json` config file: [config guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide) 
 * Run the bot: `python pokecli.py -e libencrypt.so` or specify `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.so` if you run multiple accounts
 * Start the webserver: `python webserver.py` and access it: [http:127.0.0.1:5000](http:127.0.0.1:5000)

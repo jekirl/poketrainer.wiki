@@ -38,7 +38,7 @@ Altough a version of python ships included with OSX, Python is most easily insta
 # Linux
 On Debian or Ubuntu Linux:
 * Download and unzip the latest version of [poketrainer](https://github.com/j-e-k/poketrainer) 
-* Install python: `aptitude install python python-dev`
+* Install python and essentials: `aptitude install python python-dev git python-setuptools build-essential`
 * Install pip: `easy_install pip`
 * Install required python modules via pip: `pip install -r requirements.txt`
 * See [here](https://github.com/j-e-k/poketrainer/wiki/libencrypt.so) for how to compile the libencrypt.so. If you don't want to compile it yourself, you could also search for a precompiled version on [Google](https://www.google.ch/search?q=libencrypt.so+linux+pokemongo) (Use at own risk!)

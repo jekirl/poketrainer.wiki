@@ -15,6 +15,7 @@ Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform 
 * Google Maps API support (Must get API key see [Google Maps API Key](https://github.com/j-e-k/poketrainer/wiki/Google-Maps-API-Key))
 * Auto Evolution (In development)
 * Auto Egg Incubation
+* Proxy Support (HTTP/HTTPS, SOCKS5, Basic Auth)
 * And more. (See [Configuration Guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide))
 
 # Helpful topics that need to be added

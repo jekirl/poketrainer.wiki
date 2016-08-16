@@ -18,9 +18,9 @@ Poketrainer is a Pokemon Go trainer designed to be versatile and cross platform 
 * And more. (See [Configuration Guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide))
 
 # Helpful topics that need to be added
-* Install guides on all three mainstream OS EX:(Windows, OSX, Linux).
-* Configuration Guide / Examples.
-* ETC.
+* Test and improve Install Guides on all three mainstream OS EX:(Windows, OSX, Linux).
+* Improve Configuration Guide / Examples.
+* etc.
 
 
 

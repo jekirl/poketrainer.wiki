@@ -19,7 +19,7 @@ Installing:
 * Copy `libencrypt.so` or `encrypt.so` to your bot directory
 * See [here](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide) for the configuration guide.
 * Now all thats left to do is run the bot. Using the command prompt you already had open make sure you are still in the poketrainer directory and run this command `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.SO` or if you have linux 'python pokecli.py -i ACCOUNT_INDEX -e /libencrypt.SO' 
-* Start the webserver: `python webserver.py` and access it: [http:127.0.0.1:5000](http:127.0.0.1:5000)
+* Start the webserver: `python webserver.py` and access it: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 # OSX
 Altough a version of python ships included with OSX, Python is most easily installed via [Homebrew] (http://brew.sh/).
@@ -33,7 +33,7 @@ Altough a version of python ships included with OSX, Python is most easily insta
 * Copy `libencrypt.so` or `encrypt.so` to your bot directory
 * Edit your `config.json` config file: [config guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide) 
 * Run the bot: `python pokecli.py -e encrypt.so` or specify `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.so` if you run multiple accounts
-* Start the webserver: `python webserver.py` and access it: [http:127.0.0.1:5000](http:127.0.0.1:5000)
+* Start the webserver: `python webserver.py` and access it: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 # Linux
 On Debian or Ubuntu Linux:
@@ -45,5 +45,5 @@ On Debian or Ubuntu Linux:
 * Copy `libencrypt.so` or `encrypt.so` to your bot directory
 * Edit your `config.json` config file: [config guide](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide) 
 * Run the bot: `python pokecli.py -e libencrypt.so` or specify `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.so` if you run multiple accounts
-* Start the webserver: `python webserver.py` and access it: [http:127.0.0.1:5000](http:127.0.0.1:5000)
+* Start the webserver: `python webserver.py` and access it: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 

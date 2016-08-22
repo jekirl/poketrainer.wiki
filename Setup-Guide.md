@@ -18,7 +18,7 @@ Installing:
 * See [here](https://github.com/j-e-k/poketrainer/wiki/libencrypt.so) for how to compile the libencrypt.so. If you don't want to compile it yourself you could also search for a precompiled version on [Google](https://www.google.ch/search?q=libencrypt.so+win+pokemongo) (Use at own risk!)
 * Copy `libencrypt.so` or `encrypt.so` to your bot directory
 * See [here](https://github.com/j-e-k/poketrainer/wiki/Configuration-Guide) for the configuration guide.
-* Now all thats left to do is run the bot. Using the command prompt you already had open make sure you are still in the poketrainer directory and run this command `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.SO` or if you have linux 'python pokecli.py -i ACCOUNT_INDEX -e /libencrypt.SO' 
+* Now run the bot using the command prompt in the poketrainer directory: `python pokecli.py -i ACCOUNT_INDEX -e libencrypt.SO` 
 * Start the webserver: `python webserver.py` and access it: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 # OSX
